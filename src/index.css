@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global styles can be added here. For example, you can
+   override the default scroll‑behaviour or fonts. Tailwind
+   will handle the majority of styling for you. */
